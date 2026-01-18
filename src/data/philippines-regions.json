@@ -1,0 +1,141 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "NCR", "region": "National Capital Region" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[120.9, 14.4], [121.1, 14.4], [121.1, 14.8], [120.9, 14.8], [120.9, 14.4]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region I", "region": "Ilocos Region" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[119.8, 15.8], [120.6, 15.8], [120.9, 17.5], [120.4, 18.6], [119.8, 18.5], [119.8, 15.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region II", "region": "Cagayan Valley" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[120.9, 15.8], [122.2, 16.2], [122.4, 18.6], [121.2, 19.0], [120.4, 18.6], [120.9, 17.5], [120.9, 15.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region III", "region": "Central Luzon" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[119.8, 14.8], [121.1, 14.8], [121.5, 15.8], [120.6, 15.8], [119.8, 15.8], [119.8, 14.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "CALABARZON", "region": "CALABARZON" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[120.9, 13.5], [122.0, 13.8], [122.0, 14.4], [121.1, 14.4], [120.9, 14.4], [120.9, 13.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "MIMAROPA", "region": "MIMAROPA" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[117.5, 9.5], [121.5, 9.5], [121.5, 13.5], [120.0, 13.5], [118.5, 12.0], [117.5, 9.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region V", "region": "Bicol Region" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[122.0, 12.5], [124.5, 12.5], [124.5, 14.4], [122.0, 14.4], [122.0, 12.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region VI", "region": "Western Visayas" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[121.8, 10.0], [123.2, 10.0], [123.5, 11.8], [122.0, 12.0], [121.8, 10.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region VII", "region": "Central Visayas" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[123.2, 9.2], [124.5, 9.5], [124.2, 11.2], [123.5, 11.8], [123.2, 10.0], [123.2, 9.2]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region VIII", "region": "Eastern Visayas" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.2, 10.0], [125.8, 10.5], [125.5, 12.5], [124.5, 12.5], [124.2, 11.2], [124.2, 10.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region IX", "region": "Zamboanga Peninsula" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[121.5, 6.8], [123.5, 7.0], [123.8, 8.5], [122.0, 8.2], [121.5, 6.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region X", "region": "Northern Mindanao" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[123.5, 7.5], [125.2, 7.8], [125.5, 9.0], [124.2, 9.2], [123.5, 8.5], [123.5, 7.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region XI", "region": "Davao Region" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[125.2, 6.0], [126.8, 6.5], [126.5, 8.0], [125.5, 8.5], [125.2, 7.8], [125.2, 6.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Region XII", "region": "SOCCSKSARGEN" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.0, 5.8], [125.2, 6.0], [125.2, 7.8], [125.2, 7.8], [123.8, 7.5], [124.0, 5.8]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Caraga", "region": "Caraga" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[125.5, 8.0], [126.8, 8.5], [126.5, 10.0], [125.5, 9.5], [125.5, 8.5], [125.5, 8.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "CAR", "region": "Cordillera Administrative Region" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[120.6, 16.5], [121.2, 16.8], [121.2, 17.8], [120.4, 17.5], [120.6, 16.5]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "BARMM", "region": "Bangsamoro" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[119.5, 5.5], [124.0, 5.5], [124.0, 7.5], [121.5, 7.5], [119.5, 6.5], [119.5, 5.5]]]
+      }
+    }
+  ]
+}
